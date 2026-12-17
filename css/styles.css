@@ -86,6 +86,8 @@
 
 html {
     scroll-behavior: smooth;
+    /* Keep anchor targets clear of the 80px fixed header */
+    scroll-padding-top: 80px;
 }
 
 body {
