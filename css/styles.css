@@ -86,6 +86,8 @@
 
 html {
     scroll-behavior: smooth;
+    /* Keep anchor targets clear of the 80px fixed header */
+    scroll-padding-top: 80px;
 }
 
 body {
@@ -692,6 +694,34 @@ section {
 }
 
 /* Course Legend */
+.degree {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: var(--space-xs) var(--space-md);
+    padding: var(--space-lg);
+    margin-bottom: var(--space-2xl);
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+}
+
+.degree h3 {
+    font-size: 1.125rem;
+    font-weight: var(--font-weight-semibold);
+    color: var(--text-primary);
+}
+
+.coursework-heading {
+    font-size: 1rem;
+    font-weight: var(--font-weight-semibold);
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: var(--space-md);
+}
+
 .course-legend {
     display: flex;
     flex-wrap: wrap;
@@ -1035,13 +1065,6 @@ section {
     left: 0;
     color: var(--accent);
     font-weight: var(--font-weight-bold);
-}
-
-.experience-placeholder {
-    text-align: center;
-    padding: var(--space-lg);
-    color: var(--text-muted);
-    font-style: italic;
 }
 
 /* ================================================================
